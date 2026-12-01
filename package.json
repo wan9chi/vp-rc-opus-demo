@@ -1,0 +1,12 @@
+{
+  "name": "vp-rc-opus-demo",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "5.9.3",
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.0b75e1de4ebf9e4bf6baf3526798718db29102ea",
+    "vite-plus": "0.0.0-commit.0b75e1de4ebf9e4bf6baf3526798718db29102ea"
+  },
+  "packageManager": "pnpm@12.23.0"
+}
