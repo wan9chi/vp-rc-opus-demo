@@ -28,6 +28,7 @@ jobs:
       - run: vp run lint
       - run: vp run build
       - run: vp run test
+      - run: ls -la dist dist/assets
 
       # Added by onboarding tester for evidence; not in the docs example.
       - if: always()
